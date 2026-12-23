@@ -14,7 +14,17 @@ export default defineConfig({
   //src文件夹配置别名
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "src"),
+      "@": path.resolve(import.meta.dirname, "src"),
+    },
+  },
+  //配置代理跨域
+  server: {
+    proxy: {
+      // 使用 proxy 实例
+      "/api": {
+        target: "http://syt.atguigu.com",
+        changeOrigin: true,
+      },
     },
   },
 });

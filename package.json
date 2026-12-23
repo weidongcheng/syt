@@ -9,8 +9,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "axios": "^1.23.0",
     "devframe": "^1.6.0",
-    "vue": "^3.5.48"
+    "element-plus": "^2.14.10",
+    "sass": "^1.109.0",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
